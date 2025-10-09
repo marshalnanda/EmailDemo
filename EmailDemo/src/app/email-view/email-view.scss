@@ -1,0 +1,225 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    min-height: 100vh;
+}
+
+.main-container {
+    
+    width: 100%;
+    max-width: 900px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+
+    width: 100vh; 
+    height: 100vh; 
+    overflow: hidden; 
+}
+
+.action-icons {
+    padding-left: 5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-shrink: 0; 
+}
+
+.icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    cursor: pointer;
+    padding: 0.5rem;
+}
+
+.message {
+    padding: 2rem 1.5rem;
+    flex-grow: 1; 
+    overflow-y: auto;
+    min-height: 0; 
+}
+
+.message-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.avatar {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 1rem;
+}
+
+.sender-name {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: black;
+    line-height: 1.2;
+}
+
+.subject {
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: rgb(27, 26, 26);
+}
+
+.email-address {
+    font-size: 0.7rem;
+    color: rgb(158, 154, 154);
+    font-weight: 400;
+}
+
+.timestamp {
+    font-weight: bold;
+}
+
+.message-body-text {
+    font-size: 0.7rem;
+    padding-left: 3.5rem;
+}
+
+h1 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: black;
+    margin-top: 1rem;
+}
+
+.message-body-text p {
+    color: rgb(104, 101, 101);
+    margin-bottom: 1rem;
+}
+
+.attachments-section {
+    padding-left: 3.5rem;
+    margin-top: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.attachments-section a {
+    font-size: 0.875rem;
+    color: skyblue;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    width: fit-content;
+}
+
+.attachments-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 1rem;
+}
+
+.attachment-item img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    cursor: zoom-in;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.attachment-item img:hover {
+    transform: scale(1.02);
+}
+
+.attachment-item:nth-child(1) img {
+    height: 210px;
+}
+
+.attachment-item:nth-child(1) {
+    grid-row: span 2;
+}
+
+.attachments-footer {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.download-button {
+    padding: 0.5rem 1rem;
+    border: 1px solid rgb(187, 187, 187);
+    border-radius: 0.5rem;
+    background-color: white;
+    color: rgb(104, 101, 101);
+    cursor: pointer;
+    font-size: 0.875rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.download-button:hover {
+    background-color: #f3f4f6;
+    color: var(--text-dark);
+}
+
+.download-button svg {
+    margin-right: 0.5rem;
+    stroke: currentColor;
+}
+
+.file-size {
+    font-size: 0.875rem;
+    color: rgb(158, 156, 156);
+}
+
+.compose-bar {
+    border-radius: 2rem;
+    padding : 0.5rem;
+    margin-bottom: 3rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
+    display: flex;
+    align-items: center;
+    border: 1px solid rgb(124, 124, 124);
+}
+
+.input-box {
+    flex-grow: 1;
+    border: none;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    outline: none;
+}
+
+
+.send-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.send-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    fill: none;
+    stroke: rgb(187, 187, 187);
+    transition: opacity 0.2s;
+}
+
+.message {
+    overflow-y: auto; 
+    scrollbar-width: none;
+    -ms-overflow-style: none; 
+}
+
+.message::-webkit-scrollbar {
+    width: 0px;
+    background: transparent;
+}
+
+
+
+

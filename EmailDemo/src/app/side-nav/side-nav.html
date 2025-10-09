@@ -1,0 +1,28 @@
+<div class="sidebar">
+  <div class="profile">
+    <img src="assets/images/mike.png" alt="Profile" class="avatar" />
+    <div>
+      <h3>Mike Manson</h3>
+      <p>iamkiran@gmail.com</p>
+    </div>
+  </div>
+
+  <ul class="menu">
+    <li [class.active]="activeIndex === 0" (click)="setActive(0)"><img src="assets/images/Navbar/inbox.png" alt="Inbox"/> Inbox </li>
+    <li [class.active]="activeIndex === 1" (click)="setActive(1)"><img src="assets/images/Navbar/flagged.png" alt="Flagged" /> Flagged</li>
+    <li [class.active]="activeIndex === 2" (click)="setActive(2)"><img src="assets/images/Navbar/draft.png" alt="Draft"/> Draft</li>
+    <li [class.active]="activeIndex === 3" (click)="setActive(3)"><img src="assets/images/Navbar/sent.png" alt="Sent"/> Sent</li>
+    <li [class.active]="activeIndex === 4" (click)="setActive(4)"><img src="assets/images/Navbar/trash.png" alt="Trash"/> Trash</li>
+    <li [class.active]="activeIndex === 5" (click)="setActive(5)"><img src="assets/images/Navbar/flagged.png" alt="More"/> More</li>
+
+    <div class="folders-header">
+  <h4>Folders</h4>
+  <span class="add-btn">Add</span>
+</div>
+      <li [class.active]="activeIndex === 6" (click)="setActive(6)"><img src="assets/images/Navbar/office.png" alt="Office"  /> Office</li>
+      <li [class.active]="activeIndex === 7" (click)="setActive(7)"><img src="assets/images/Navbar/personal.png" alt="Personal" /> Personal</li>
+      <li [class.active]="activeIndex === 8" (click)="setActive(8)"><img src="assets/images/Navbar/freelance.png" alt="Freelance" /> Freelance</li>
+  </ul>
+
+  <button class="compose-btn">Compose</button>
+</div>

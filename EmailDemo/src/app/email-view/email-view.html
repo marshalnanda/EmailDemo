@@ -1,0 +1,50 @@
+<div class="main-container" *ngIf="email">
+  <div class="action-icons">
+    <img class="icon" src="assets/images/reply.png" alt="reply">
+    <img class="icon" src="assets/images/replyAll.png" alt="replyAll">           
+    <img class="icon" src="assets/images/folder.png" alt="folder">
+    <img class="icon" src="assets/images/trash.png" alt="trash">        
+  </div>
+
+  <div class="message">
+    <div class="message-header">
+      <img [src]="email.avatarUrl" alt="user Avatar" class="avatar">
+      <div class="header-details">
+        <div class="sender-name">{{ email.sender }}</div>
+        <div class="subject">{{ email.subject }}</div>
+        <div class="email-address">{{ email.senderEmail }}</div>
+      </div>
+    </div>
+
+    <div class="message-body-text">
+      <div class="timestamp">{{ email.date }}</div>
+      <h1>Hi {{ email.sender }},</h1>
+      <p>{{ email.body }}</p>
+    </div>
+
+    <div class="attachments-section" *ngIf="email?.attachments?.length">
+      <a href="#">📎 {{ email.attachmentsCount }} Attachments</a>
+      <div class="attachments-grid">
+        <div class="attachment-item" *ngFor="let att of email.attachments">
+          <img [src]="att.url" [alt]="att.name || 'Attachment'">
+        </div>
+      </div>
+
+      <div class="attachments-footer">
+        <button class="download-button">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="m16 11-4 4-4-4"/><path d="M2 17v3a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-3"/></svg>
+          Download
+        </button>
+        <span class="file-size">5.6 mb total</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="compose-bar">
+    <input type="text" class="input-box" placeholder="Type Message...">
+    <svg class="icon attach-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.44 11.05 15.65 5.26a4 4 0 0 0-5.61 0L4.34 9.87a3.5 3.5 0 0 0 4.29 5.06l6.6-6.6a1.5 1.5 0 0 1 2.12 2.12l-6.6 6.6a3.5 3.5 0 0 1-5.06-4.29l5.79-5.79"/></svg>
+    <button class="send-button">
+      <svg class="send-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4 20-7z"/><path d="M22 2 11 13"/></svg>
+    </button>
+  </div>
+</div>

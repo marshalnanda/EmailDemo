@@ -1,0 +1,20 @@
+<div class="card-container">
+  <div class="message-card">
+    <div class="header">
+      <img [src]="email.avatarUrl" alt="User Avatar" class="avatar">
+      <div class="content-wrapper">
+        <div class="top-line">
+          <span class="name"> {{email.sender}} </span>
+          <div class="time">
+            <span class="date"> {{email.date}} </span>
+          </div>
+        </div>
+        <h2 class="subject"> {{email.subject}} </h2>
+      </div>
+    </div>
+    <p class="message-body">{{email.body}}</p>
+    <div class="attachments-link" *ngIf="email.attachments?.length">
+      <a href="#"> 📎 {{email.attachments?.length}} Attachments</a>
+    </div>
+  </div>
+</div>
